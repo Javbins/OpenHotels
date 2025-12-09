@@ -21,7 +21,7 @@ gem "solid_queue"
 gem "solid_cable"
 
 gem 'jwt'
-gem 'active_model_serializers', '~> 0.10.12'
+gem 'active_model_serializers', '~> 0.10.16'
 
 
 
